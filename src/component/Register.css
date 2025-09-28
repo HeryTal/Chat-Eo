@@ -1,0 +1,110 @@
+/* Section principale */
+.register-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: url("/public/background.png") repeat center center fixed;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Carte blanche */
+.register-card {
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  padding: 2rem;
+  border-radius: 1rem;
+  width: 20rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header de la carte */
+.register-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centre le logo + texte */
+  gap: 0.5rem;
+  text-align: center;
+}
+
+.register-header img {
+  width: 50px;   /* augmente un peu la taille pour être lisible */
+  height: 50px;
+  margin-bottom: 0.5rem;
+}
+
+.register-header h1 {
+  font-size: 1.75rem;
+  font-weight: bold;
+}
+
+.register-header p {
+  font-size: 0.875rem;
+  color: #6b7280; /* gris clair */
+  margin-top: 0.25rem;
+}
+
+/* Inputs */
+.register-inputs {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.register-inputs input {
+  padding: 0.5rem;
+  border-radius: 0.375rem;
+  border: 1px solid #34d399; /* vert clair */
+  background-color: rgba(1,170,133,0.1);
+  color: #004939;
+  outline: none;
+  font-weight: 500;
+}
+
+.register-inputs input::placeholder {
+  color: rgba(0,73,57,0.35);
+}
+
+/* Bouton */
+.register-button button {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 1rem;
+  background-color: #01aa85;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 0.375rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.register-button button:hover {
+  background-color: #019e76;
+}
+
+/* Footer */
+.register-footer {
+  margin-top: 1.25rem;
+  text-align: center;
+}
+
+.register-footer button {
+  color: #6b7280;
+  font-size: 0.875rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.register-footer button:hover {
+  text-decoration: underline;
+}

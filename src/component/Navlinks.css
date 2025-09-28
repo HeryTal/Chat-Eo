@@ -1,0 +1,177 @@
+/* ===== Sidebar principale ===== */
+.nav-section {
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: flex-start;
+    height: 100vh;
+    width: 100%;
+    background-color: #075e54; /* Vert WhatsApp */
+    padding: 0;
+    z-index: 10;
+}
+
+/* Desktop sidebar */
+@media (min-width: 1024px) {
+    .nav-section {
+        position: static;
+        width: 80px;
+        height: 100vh;
+        padding: 1rem 0;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .nav-section {
+        width: 100px;
+        height: 100vh;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+        padding: 1rem 0;
+    }
+}
+
+/* Main container */
+.nav-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0 1rem;
+}
+
+@media (min-width: 1024px) {
+    .nav-main {
+        flex-direction: column;
+        gap: 2rem;
+        padding: 0;
+    }
+}
+
+/* Logo */
+.nav-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+ /* Vert plus clair pour le logo */
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+    width: 10px;
+}
+
+.nav-logo:hover {
+    transform: scale(1.05);
+}
+
+.logo-img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+@media (min-width: 1024px) {
+    .logo-img {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+@media (max-width: 767px) {
+    .logo-img {
+        width: 25px;
+        height: 25px;
+    }
+}
+
+/* Liste des liens */
+.nav-list {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+@media (min-width: 1024px) {
+    .nav-list {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+}
+
+/* Boutons */
+.nav-btn {
+    font-size: 22px;
+    cursor: pointer;
+    color: #fff;
+    background: transparent;
+    border: none;
+    padding: 0.5rem;
+    border-radius: 50%;
+    transition: all 0.2s ease;
+}
+
+.nav-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+}
+
+.nav-btn:active {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Bouton toggle (mobile) */
+.nav-toggle {
+    display: block;
+    font-size: 22px;
+    color: #fff;
+    background: transparent;
+    border: none;
+    padding: 0.5rem;
+    border-radius: 50%;
+    transition: all 0.2s ease;
+}
+
+.nav-toggle:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+@media (min-width: 1024px) {
+    .nav-toggle {
+        display: none;
+    }
+}
+
+/* Mobile responsive */
+@media (max-width: 767px) {
+    .nav-section {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 60px;
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        background-color: #075e54;
+        z-index: 50;
+        border-top-left-radius: 12px;
+        border-top-right-radius: 12px;
+        padding: 0 1rem;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        gap: 2rem;
+    }
+}

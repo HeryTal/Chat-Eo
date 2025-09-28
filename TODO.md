@@ -1,0 +1,4 @@
+- [x] Update Chatbox.css: Add responsiveness (tablet breakpoint), modernize fonts, add subtle shadows/transitions
+- [x] Update Chatlist.css: Add responsiveness (tablet breakpoint), modernize fonts, add subtle shadows/transitions
+- [x] Test responsiveness on different screen sizes
+- [x] Verify modernized fonts and styles visually

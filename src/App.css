@@ -1,0 +1,46 @@
+/* Container principal */
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background: #f0f2f5; /* couleur proche WhatsApp Web */
+}
+
+/* Sidebar gauche : Navlinks + ChatList côte à côte */
+.sidebar {
+  display: flex;
+  flex-direction: row;   /* alignement horizontal */
+  width: 30%;
+  max-width: 350px;
+  min-width: 280px;
+  border-right: 1px solid #ddd;
+  background-color: #fff;
+}
+
+/* Navlinks à largeur fixe */
+.navlinks {
+  width: 80px;          /* largeur fixe pour icônes de navigation */
+  border-right: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 0;
+}
+
+/* ChatList prend le reste de la sidebar */
+.chatlist {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;      /* scroll si trop de chats */
+  background-color: #fff;
+}
+
+/* ChatBox à droite */
+.chatbox {
+  flex: 1;               /* prend tout l’espace restant */
+  background: #ece5dd;   /* couleur du fond de WhatsApp */
+  display: flex;
+  flex-direction: column;
+}

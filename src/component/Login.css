@@ -1,0 +1,98 @@
+/* Fond général de la section */
+.login-background {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("/public/background.png") repeat center center fixed;
+  background-size: cover;
+  background-position: center;
+}
+.login-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centre le logo + texte */
+  gap: 0.5rem;
+  text-align: center;
+}
+.login-header img {
+  width: 50px;   /* augmente un peu la taille pour être lisible */
+  height: 50px;
+  margin-bottom: 0.5rem;
+}
+
+/* Card du formulaire */
+.login-card {
+  background-color: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  border-radius: 20px;
+  height: 27rem;
+  width: 20rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Titre */
+.login-card h1 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Sous-texte */
+.login-card p {
+  text-align: center;
+  font-size: 14px;
+  color: #9ca3af;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.login-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #c6f6d5;
+  background-color: rgba(1, 170, 133, 0.11);
+  color: rgba(0, 73, 57, 0.95);
+  font-weight: 500;
+  outline: none;
+}
+
+.login-card input::placeholder {
+  color: rgba(0, 73, 57, 0.35);
+}
+
+/* Bouton Login */
+.login-card button {
+  width: 100%;
+  padding: 10px;
+  background-color: #01aa85;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  border: none;
+  transition: background 0.2s ease;
+}
+
+.login-card button:hover {
+  background-color: #019f7a;
+}
+
+/* Texte bas */
+.login-card .bottom-text {
+  margin-top: 20px;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 14px;
+}

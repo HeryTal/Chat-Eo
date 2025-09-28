@@ -1,0 +1,220 @@
+.chatlist-container {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    height: 100%;
+    width: 100%;
+    font-family: 'Inter', 'Roboto', sans-serif;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Header */
+.chatlist-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+    background-color: #f8f9fa;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.chatlist-user-info {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.chatlist-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #00a884;
+}
+
+.chatlist-more-btn {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: #555;
+    transition: transform 0.2s;
+}
+
+.chatlist-more-btn:hover {
+    transform: scale(1.1);
+}
+
+/* Messages Header */
+.chatlist-messages-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    background-color: #f5f5f5;
+    border-bottom: 1px solid #eee;
+    font-weight: bold;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Liste des messages */
+.chatlist-messages {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+}
+
+.chatlist-message-item {
+    background: transparent;
+    border: none;
+    width: 100%;
+    padding: 0;
+    cursor: pointer;
+}
+
+.chatlist-message-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background 0.15s;
+    border-radius: 8px;
+}
+
+.chatlist-message-row:hover {
+    background-color: #ebebeb;
+}
+
+.chatlist-message-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.chatlist-message-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.chatlist-message-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chatlist-message-top h2 {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0;
+    color: #111;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.chatlist-message-timestamp {
+    font-size: 12px;
+    color: #888;
+    white-space: nowrap;
+}
+
+.chatlist-message-text {
+    font-size: 14px;
+    color: #555;
+    margin-top: 2px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Chat actif */
+.chatlist-message-item.active .chatlist-message-row {
+    background-color: #d7f0ed;
+}
+
+/* Scrollbar custom */
+.chatlist-messages::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chatlist-messages::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.chatlist-messages::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+}
+
+.chatlist-messages::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* ===== TABLET ===== */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .chatlist-header {
+        padding: 1.25rem;
+    }
+
+    .chatlist-avatar {
+        width: 48px;
+        height: 48px;
+    }
+
+    .chatlist-message-row {
+        padding: 0.8rem 1.25rem;
+        gap: 1rem;
+    }
+
+    .chatlist-message-avatar {
+        width: 52px;
+        height: 52px;
+    }
+
+    .chatlist-message-top h2 {
+        font-size: 17px;
+    }
+
+    .chatlist-message-text {
+        font-size: 15px;
+    }
+}
+
+/* Responsive mobile */
+@media (max-width: 767px) {
+    .chatlist-container {
+        height: 100vh;
+    }
+
+    .chatlist-header {
+        padding: 0.75rem;
+    }
+
+    .chatlist-message-row {
+        padding: 0.6rem 0.8rem;
+    }
+
+    .chatlist-message-avatar {
+        width: 40px;
+        height: 40px;
+    }
+
+    .chatlist-message-top h2 {
+        font-size: 14px;
+    }
+
+    .chatlist-message-text {
+        font-size: 12px;
+    }
+}
